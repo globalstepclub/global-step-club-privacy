@@ -35,9 +35,14 @@ on-device data.</p>
 you can appear on the leaderboard, we store the following on our server
 (hosted by Render, render.com):</p>
 <ul>
-  <li>The email address OR mobile number you join with. Joining is
-      passwordless (no password to remember); older accounts may also have
-      a securely hashed password (we never store a plain password);</li>
+  <li>The email address you join with. Joining uses a 6-digit
+      verification code emailed to you (no password to remember); the
+      code is stored only as a secure hash and expires after 10 minutes.
+      Our email provider processes your address only to send that code.
+      Older accounts may also have a securely hashed password (we never
+      store a plain password);</li>
+  <li>Your mobile number, only if you choose to add it as an optional
+      contact number in your profile (we do not send SMS codes);</li>
   <li>Your display name and country, which are shown on the public
       leaderboard;</li>
   <li>Your daily and challenge step totals, shown as your leaderboard rank.</li>
